@@ -1,0 +1,7 @@
+out/
+__pycache__/
+medsteg/__pycache__/
+*.pyc
+_docx_extract/
+_thesis_text.txt
+_thesis_clean.txt
